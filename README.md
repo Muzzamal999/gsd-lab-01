@@ -1,2 +1,3 @@
 # gsd-lab-01
-GSD Lab Assignment 01 - sample e-commerce project repository for simulating a global software development team workflow on GitHub.
+
+This repository contains a sample e-commerce project built to simulate collaborative, globally distributed software development. It represents an online store where customers can browse products, add items to a cart, and complete checkout. The project is used here to practice GitHub workflows such as issues, branches, and pull requests across a distributed team.
